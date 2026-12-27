@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medora-qbank-validator"
+version = "0.1.0"
+description = "Offline validation for JSON and CSV multiple-choice question banks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.scripts]
+medora-qbank = "medora_qbank:main"
+
+[tool.setuptools]
+py-modules = ["medora_qbank"]
